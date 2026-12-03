@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bikin Web Portofolio Gratis Pakai AI · Jokoding</title>
+  <meta name="description" content="Template + prompt + panduan upload gratis ke GitHub Pages. Dari @jokodingg.">
+  <meta property="og:title" content="Bikin Web Portofolio Gratis Pakai AI">
+  <meta property="og:description" content="Template + prompt + panduan GitHub Pages dari @jokodingg">
+  <style>
+    :root { --hijau: #44aa00; --biru: #2b7fd4; --gelap: #1b2a44; --abu: #5b6b7a; --latar: #f4f6f9; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: var(--latar); color: #1f2933; line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 18px; }
+    header { background: var(--gelap); color: #fff; padding: 40px 0 36px; }
+    header small { color: #bfe8ff; font-weight: 700; letter-spacing: .5px; }
+    header h1 { font-size: clamp(26px, 6vw, 36px); line-height: 1.2; margin: 6px 0 10px; }
+    header p { color: #dbe6f2; }
+    .tombol { display: inline-block; margin: 16px 10px 0 0; padding: 11px 20px; border-radius: 999px; font-weight: 800; text-decoration: none; font-size: 15px; }
+    .tombol.unduh { background: var(--hijau); color: #fff; }
+    .tombol.lihat { border: 2px solid #fff; color: #fff; }
+    nav.isi { background: #fff; border-radius: 12px; padding: 14px 18px; margin: 22px 0 0; box-shadow: 0 2px 10px rgba(0,0,0,.05); font-size: 15px; }
+    nav.isi a { color: var(--biru); font-weight: 700; text-decoration: none; }
+    section { background: #fff; border-radius: 14px; padding: 24px 22px; margin: 22px 0; box-shadow: 0 2px 10px rgba(0,0,0,.05); }
+    h2 { font-size: 22px; margin-bottom: 12px; }
+    h3 { font-size: 17px; margin: 18px 0 6px; }
+    ol, ul { padding-left: 22px; }
+    li { margin: 8px 0; }
+    code { background: #eef1f5; padding: 2px 6px; border-radius: 5px; font-size: 14px; }
+    .menu { font-weight: 700; color: var(--gelap); }
+    .prompt { position: relative; background: #0d1117; color: #e6edf3; border-radius: 10px; padding: 16px 16px 16px; margin: 10px 0 6px; white-space: pre-wrap; font-family: ui-monospace, Consolas, monospace; font-size: 13.5px; line-height: 1.55; }
+    .salin { display: inline-block; margin-bottom: 6px; background: var(--biru); color: #fff; border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 800; font-size: 14px; cursor: pointer; }
+    .salin.ok { background: var(--hijau); }
+    .catatan { background: #fff8db; border-left: 4px solid #ffd400; padding: 12px 14px; border-radius: 8px; margin-top: 14px; font-size: 15px; }
+    footer { text-align: center; color: var(--abu); font-size: 14px; padding: 10px 0 40px; }
+    footer a { color: var(--biru); font-weight: 700; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <small>DARI @JOKODINGG · GRATIS</small>
+    <h1>Bikin Web Portofolio Gratis Pakai AI 🌐</h1>
+    <p>Biar waktu interview ditanya "ada link portofolio?", kamu nggak jawab "di flashdisk, Pak" 😅. Isinya: template siap edit, prompt siap salin, dan cara upload gratis sampai dapat link <b>namamu.github.io</b>.</p>
+    <a class="tombol unduh" href="index.html" download="index.html">⬇ Unduh template (index.html)</a>
+    <a class="tombol lihat" href="index.html" target="_blank">👀 Lihat contoh</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="isi">
+    Langkah: <a href="#satu">1. Isi pakai AI</a> · <a href="#dua">2. Simpan index.html</a> · <a href="#tiga">3. Upload ke GitHub Pages</a> · <a href="#tips">Tips</a>
+  </nav>
+
+  <section id="satu">
+    <h2>1️⃣ Minta AI isi web-nya</h2>
+    <p>Pakai Claude (claude.ai) atau ChatGPT, akun gratis juga bisa. Pilih salah satu cara:</p>
+
+    <h3>Cara A (paling cepat): isi template dari Jokoding</h3>
+    <p>Unduh template di atas, lampirkan file <code>index.html</code>-nya ke chat, lalu salin prompt ini dan isi bagian [ ... ]:</p>
+    <div class="prompt" id="p1">Saya lampirkan template web portofolio (index.html). Isi template ini dengan data saya di bawah. Jangan ubah struktur dan desainnya, cukup ganti semua teks contoh, link, dan bagian yang ditandai GANTI. Kirim balik SATU file index.html utuh yang siap dipakai.
+
+Nama: [nama lengkap]
+Peran/jurusan: [contoh: Mahasiswa Sistem Informasi · UI/UX Designer]
+Tentang saya (1–2 kalimat): [...]
+Skill (5–8): [...]
+Proyek 1: [judul] – [1 kalimat apa yang dibuat & hasilnya] – [alat yang dipakai] – [link, kalau ada]
+Proyek 2: [...]
+Proyek 3: [...]
+WhatsApp (format 62, tanpa 0 depan): [62812xxxx]
+Email: [...]
+LinkedIn: [link, atau hapus]
+GitHub: [link, atau hapus]
+Warna aksen favorit: [contoh: biru tua / hijau / ungu]</div>
+    <button class="salin" data-target="p1">Salin prompt</button>
+
+    <h3>Cara B: bikin dari nol</h3>
+    <div class="prompt" id="p2">Buatkan web portofolio satu halaman dalam SATU file index.html (HTML + CSS di dalam file yang sama, tanpa framework, tanpa file lain). Isinya:
+- Header: nama [...], peran [...], 1–2 kalimat tentang saya [...], tombol WhatsApp ke https://wa.me/[62812xxxx]
+- Bagian Skill: [5–8 skill]
+- Bagian Proyek: 3 kartu (judul, deskripsi 1 kalimat, alat, tombol "Lihat proyek"): [proyek 1], [proyek 2], [proyek 3]
+- Bagian Kontak: WhatsApp, email [...], LinkedIn [...], GitHub [...]
+Desain modern dan bersih, responsif (rapi di HP), warna utama [...]. Kirim kodenya lengkap dalam satu blok.</div>
+    <button class="salin" data-target="p2">Salin prompt</button>
+
+    <h3>Mau diubah lagi? Lanjutkan di chat yang sama</h3>
+    <div class="prompt" id="p3">Revisi index.html tadi: [contoh: ganti warna jadi hijau tua / tambah bagian "Pengalaman Organisasi" berisi ... / tambah tombol "Unduh CV" ke file cv.pdf / buat tampilan di HP lebih rapi]. Kirim lagi file index.html utuh.</div>
+    <button class="salin" data-target="p3">Salin prompt</button>
+
+    <div class="catatan">⚠️ AI bisa salah atau mengarang. <b>Baca ulang semua isi</b> sebelum upload: nama, nomor, link, dan proyek harus milik kamu sendiri. Jangan cantumkan alamat rumah, NIK, atau data pribadi lain.</div>
+  </section>
+
+  <section id="dua">
+    <h2>2️⃣ Simpan jadi file index.html</h2>
+    <ul>
+      <li>Kalau AI memberi file: klik <span class="menu">Download</span>.</li>
+      <li>Kalau AI memberi kode: salin semua kodenya → buka Notepad (Windows) / TextEdit mode teks polos (Mac) → tempel → <span class="menu">Save As</span> → nama file <code>index.html</code> (pilih "All files", encoding UTF-8).</li>
+      <li>Nama file <b>harus persis</b> <code>index.html</code>, huruf kecil semua.</li>
+      <li>Cek dulu: klik dua kali file-nya → terbuka di browser → pastikan tampilannya sudah benar.</li>
+      <li>Punya foto? Simpan di folder yang sama, misalnya <code>foto.jpg</code> (ikuti petunjuk di dalam template).</li>
+    </ul>
+  </section>
+
+  <section id="tiga">
+    <h2>3️⃣ Upload gratis ke GitHub Pages</h2>
+    <ol>
+      <li>Daftar/masuk di <b>github.com</b> (gratis). Ingat <b>username</b> kamu, karena itu yang jadi alamat web-mu.</li>
+      <li>Klik <span class="menu">+</span> (kanan atas) → <span class="menu">New repository</span>.</li>
+      <li>Di <span class="menu">Repository name</span>, ketik <b>persis</b>: <code>usernamekamu.github.io</code> (contoh: username <code>budi123</code> → <code>budi123.github.io</code>). Pilih <span class="menu">Public</span> → <span class="menu">Create repository</span>.</li>
+      <li>Di halaman repo, klik <span class="menu">uploading an existing file</span> (atau <span class="menu">Add file → Upload files</span>) → seret <code>index.html</code> (dan <code>foto.jpg</code> kalau ada) → klik <span class="menu">Commit changes</span>.</li>
+      <li>Buka <span class="menu">Settings → Pages</span>. Di <span class="menu">Build and deployment → Source</span> pilih <span class="menu">Deploy from a branch</span> → Branch <span class="menu">main</span>, folder <span class="menu">/ (root)</span> → <span class="menu">Save</span>.</li>
+      <li>Tunggu sebentar (bisa sampai ±10 menit), lalu refresh halaman Pages. Muncul tulisan <b>"Your site is live at https://usernamekamu.github.io"</b> 🎉</li>
+    </ol>
+    <div class="catatan">💡 Mau ganti isi? Buka <code>index.html</code> di repo → ikon pensil (Edit) → ubah → <span class="menu">Commit changes</span>. Web akan ter-update beberapa menit kemudian.</div>
+  </section>
+
+  <section id="tips">
+    <h2>✅ Tips biar dilirik HRD</h2>
+    <ul>
+      <li>Taruh link-nya di CV, bio LinkedIn/Instagram, dan email lamaran.</li>
+      <li>Tulis <b>hasil</b> proyek, bukan cuma nama. Contoh: "antrean kantin jadi 2× lebih cepat".</li>
+      <li>Tambahkan screenshot proyek dan link demo/GitHub kalau ada.</li>
+      <li>Cek tampilannya di HP, karena banyak HRD membuka link dari HP.</li>
+      <li>Link masih 404? Cek lagi nama repo (harus <code>usernamekamu.github.io</code>), nama file (<code>index.html</code>), lalu tunggu beberapa menit.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  Dibuat oleh <b>Jokoding</b> · follow <a href="https://www.instagram.com/jokodingg/" target="_blank" rel="noopener">@jokodingg</a> buat cerita berikutnya: <b>Bikin CV ATS Pakai AI 📄</b><br>
+  Butuh bantuan project/tugas IT? Konsultasi gratis di <a href="https://jokoding.id" target="_blank" rel="noopener">jokoding.id</a>
+</footer>
+
+<script>
+  document.querySelectorAll('.salin').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const t = document.getElementById(b.dataset.target).innerText;
+      try { await navigator.clipboard.writeText(t); } catch (e) {
+        const r = document.createRange(); r.selectNodeContents(document.getElementById(b.dataset.target));
+        const s = window.getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); s.removeAllRanges();
+      }
+      b.textContent = 'Tersalin ✓'; b.classList.add('ok');
+      setTimeout(() => { b.textContent = 'Salin prompt'; b.classList.remove('ok'); }, 1800);
+    });
+  });
+</script>
+</body>
+</html>
